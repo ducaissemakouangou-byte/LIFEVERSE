@@ -1,0 +1,29 @@
+
+# Unreal Engine - fichiers temporaires
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Fichiers de compilation
+Build/
